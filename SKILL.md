@@ -108,8 +108,7 @@ ticks exist, flag the limitation and seek independent axis evidence. Withhold
 ambiguous series. Check the traced series separately against the original.
 Record figure, panel, series, station and time span across versions. Repeated
 figures and denser pixel sampling must not increase the observation count.
- Every
-line series gets `trace_sanity` in `report.json` (coverage, span coverage,
+Every line series gets `trace_sanity` in `report.json` (coverage, span coverage,
 candidates per column, ambiguous columns, coincidence with other series); set
 `trace_sanity: {"enforce": true}` to withhold a failing series. When colour cannot
 separate curves: declare `style` (`solid`/`dashed`/`dotted`) per series, and for
@@ -118,6 +117,21 @@ series (a point or a list of points). Touches that geometry cannot resolve are
 reported as ambiguous until a seed re-anchors the curve; add seeds, never
 loosen limits. `report.json` and `extraction_method` name the engine version
 and commit, so every CSV can be traced to the code that produced it.
+
+## Project handoff
+
+For each exported series, resolve its exact figure stem to the original crop,
+comparison, recreation and calibration record required by the project. Check
+the crop hash and panel identity. A matching page prefix alone cannot identify
+a series. If the project requires axis R², require explicit finite numbers on
+both axes within the accepted range. Treat missing values, a rejected trace or
+a stale overlay as unresolved. Keep that series out of the release set.
+
+For evaporation pans, verify the measured series against the legend and
+caption, including vessel, screen treatment and time basis. Keep model curves
+separate. Distinguish monthly means of daily rates from monthly totals. If the
+axis and caption conflict, retain the evidence for review before conversion.
+Check duplicate times within each station, treatment and variable.
 
 ## Deliver and validate
 
