@@ -100,7 +100,15 @@ or gappy curves. Inspect `evidence-{series}.png` and the refined colour in
 
 ## Same-colour curves and tracking plausibility
 
-Calibration R² proves the axes, not that the right curve was followed. Every
+Two distinct anchors on a linear axis give a perfect fit even with a wrong
+label. Check an independent tick on each numeric axis in the exact crop,
+using the correct transform, direction and units. Record expected and mapped
+values, pixel residual and tolerance based on visible tick width. If only two
+ticks exist, flag the limitation and seek independent axis evidence. Withhold
+ambiguous series. Check the traced series separately against the original.
+Record figure, panel, series, station and time span across versions. Repeated
+figures and denser pixel sampling must not increase the observation count.
+ Every
 line series gets `trace_sanity` in `report.json` (coverage, span coverage,
 candidates per column, ambiguous columns, coincidence with other series); set
 `trace_sanity: {"enforce": true}` to withhold a failing series. When colour cannot
