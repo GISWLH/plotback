@@ -15,6 +15,14 @@
 
 [交互画廊](https://giswlh.github.io/plotback/) · [快速开始](#快速开始) · [工作原理](#工作原理) · [全部分数](#全部分数包括失败案例) · [Agent 技能](#在-ai-agent-中使用) · [边界](#能力边界)
 
+<table>
+  <tr>
+    <td align="center" width="200"><a href="https://github.com/GISWLH/paperget"><img src="https://raw.githubusercontent.com/GISWLH/paperget/main/assets/brand/logo-compact.png" width="44" height="44" alt=""><br><b>paperget</b></a><br><sub>获取并校验 PDF</sub></td>
+    <td align="center" width="200"><a href="https://github.com/GISWLH/litmine"><img src="https://raw.githubusercontent.com/GISWLH/litmine/main/assets/brand/logo-compact.png" width="44" height="44" alt=""><br><b>litmine</b></a><br><sub>从论文提取数据</sub></td>
+    <td align="center" width="200"><img src="assets/brand/logo-compact.png" width="44" height="44" alt=""><br><b>plotback</b><br><sub>从曲线还原数据</sub></td>
+  </tr>
+</table>
+
 </div>
 
 <p align="center"><img src="assets/readme/hero.gif" alt="真实论文图：遮住图例，扫描线追踪实测 NEE 曲线，CSV 逐行生成，被遮挡的时刻显示为空行" width="100%"></p>

@@ -15,6 +15,14 @@
 
 [ギャラリー](https://giswlh.github.io/plotback/) · [クイックスタート](#クイックスタート) · [仕組み](#仕組み) · [全スコア](#全スコア失敗例も含めて) · [エージェント](#ai-エージェントから使う) · [制約](#できないこと)
 
+<table>
+  <tr>
+    <td align="center" width="200"><a href="https://github.com/GISWLH/paperget"><img src="https://raw.githubusercontent.com/GISWLH/paperget/main/assets/brand/logo-compact.png" width="44" height="44" alt=""><br><b>paperget</b></a><br><sub>PDF を取得・検証</sub></td>
+    <td align="center" width="200"><a href="https://github.com/GISWLH/litmine"><img src="https://raw.githubusercontent.com/GISWLH/litmine/main/assets/brand/logo-compact.png" width="44" height="44" alt=""><br><b>litmine</b></a><br><sub>論文からデータを抽出</sub></td>
+    <td align="center" width="200"><img src="assets/brand/logo-compact.png" width="44" height="44" alt=""><br><b>plotback</b><br><sub>曲線を数値化</sub></td>
+  </tr>
+</table>
+
 </div>
 
 <p align="center"><img src="assets/readme/hero.gif" alt="実際の論文図：凡例をマスクし、走査線が実測 NEE 曲線を追跡して CSV 行が埋まっていく。隠れた時刻は空行になる" width="100%"></p>

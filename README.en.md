@@ -15,6 +15,14 @@
 
 [Gallery](https://giswlh.github.io/plotback/) · [Quick start](#quick-start) · [How it works](#how-it-works) · [Scores](#every-score-including-the-failures) · [Agent skill](#use-it-from-your-ai-agent) · [Limits](#honest-limits)
 
+<table>
+  <tr>
+    <td align="center" width="200"><a href="https://github.com/GISWLH/paperget"><img src="https://raw.githubusercontent.com/GISWLH/paperget/main/assets/brand/logo-compact.png" width="44" height="44" alt=""><br><b>paperget</b></a><br><sub>Fetch and verify PDFs</sub></td>
+    <td align="center" width="200"><a href="https://github.com/GISWLH/litmine"><img src="https://raw.githubusercontent.com/GISWLH/litmine/main/assets/brand/logo-compact.png" width="44" height="44" alt=""><br><b>litmine</b></a><br><sub>Extract data from papers</sub></td>
+    <td align="center" width="200"><img src="assets/brand/logo-compact.png" width="44" height="44" alt=""><br><b>plotback</b><br><sub>Digitize curves</sub></td>
+  </tr>
+</table>
+
 </div>
 
 <p align="center"><img src="assets/readme/hero.gif" alt="A real paper figure: the legend is masked, a scan line traces the measured NEE curve, and CSV rows fill in. Hidden hours show as empty rows." width="100%"></p>
